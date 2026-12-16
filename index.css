@@ -1,0 +1,156 @@
+body {
+    font-size: larger;
+}
+
+.list {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    justify-content: center;
+}
+
+.lienMenu {
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+}
+
+.lienMenu:hover {
+    font-weight: bold;
+    color: blanchedalmond;
+    font-size: x-large;
+}
+
+.menu {
+    background-color: rgb(128, 48, 56);
+    padding: 5px;
+
+}
+
+#Acceuil {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    gap: 20px;
+    text-align: center;
+    margin: 80px 150px 0px 150px;
+
+}
+
+.profil {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 1px rgb(236, 230, 230)solid;
+}
+
+.info {
+    display: flex;
+    gap: 10PX;
+}
+
+.imagelinkedin {
+    width: 30px;
+    height: 30px;
+}
+
+.infolien {
+    background-color: rgb(100, 27, 27);
+    padding: 10px;
+    color: white;
+    border-radius: 10PX;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.sep {
+    height: 2px;
+    width: 1000px;
+    background-color: brown;
+    margin: 20px 200px 20px 200px;
+}
+
+h3 {
+    color: rgb(107, 30, 30);
+    font-size: 30px;
+    text-align: center;
+    margin: 5px;
+}
+
+.specialite {
+    color: rgb(19, 18, 18);
+    font-size: 22px;
+    font-weight: bold;
+    margin: 5px;
+
+}
+
+.description {
+    color: grey;
+    font-size: 18px;
+    text-align: center;
+    width: 80%;
+    margin: 10px;
+
+}
+h2{
+    margin-left: 250px;
+    color: rgb(52, 52, 101);
+    font-style: italic;
+    text-decoration: underline;
+   } 
+.details{
+    margin-left:200px ;
+    border-left: 2px rgb(30, 30, 47) solid;
+    padding-left: 20px;
+    margin-top: 40px;
+    } 
+    .Ecole {
+        color: rgb(123, 71, 76);
+        font-style: italic;
+        font-size: larger;
+     } 
+     .projetsdetails{
+        display: flex;
+        gap: 10px; 
+        margin:20px;
+        align-items:center ;
+        justify-content:center ;
+ }
+.projetsContenu {
+    background-color: snow;
+    border: 1px rgb(170, 123, 123) solid;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    width: 35%;
+    transition: background-color 3s ease-in-out;
+}
+
+.projetsContenu:hover{
+    transform: translateY(-8px);
+    box-shadow:0 5px 15px rgb(170, 123, 123) ;
+}
+.competencesContenu {
+    background-color: snow;
+    border-left: 4px brown solid;
+    border-radius: 10px;
+    padding: 20px;
+    width: 20%;
+    height: 230px;
+    text-align: left;
+}
+
+.competencesContenu:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 15px grey;
+}
+h4 {
+    color: rgb(107, 30, 30);
+    font-size: 20px;
+}
